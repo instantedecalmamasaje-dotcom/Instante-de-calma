@@ -1,9 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://masajes-instantedecalma.cl/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<!-- ============================================================
+     sitemap.xml — Instante de Calma
+     Mapa del sitio con imágenes propias del dominio y hreflang
+     ============================================================ -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+    <url>
+        <loc>https://www.masajes-instantedecalma.cl/</loc>
+        <lastmod>2026-12-09T00:00:00-03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+
+        <!-- Hreflang -->
+        <xhtml:link rel="alternate" hreflang="es-CL" href="https://www.masajes-instantedecalma.cl/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://www.masajes-instantedecalma.cl/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masajes-instantedecalma.cl/"/>
+
+        <!-- Imágenes propias del sitio -->
+        <image:image>
+            <image:loc>https://www.masajes-instantedecalma.cl/Pilar.jpeg</image:loc>
+            <image:title>Pilar Quezada, masoterapeuta certificada en San Miguel, Santiago de Chile</image:title>
+            <image:caption>Pilar Alejandra Quezada Param, masoterapeuta certificada por el Instituto Profesional Los Leones. Masajes profesionales en la Región Metropolitana, Chile.</image:caption>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://www.masajes-instantedecalma.cl/Relajante.jpeg</image:loc>
+            <image:title>Masaje relajante anti-estrés con aceites esenciales en Santiago, Región Metropolitana</image:title>
+            <image:caption>Masaje relajante cuerpo completo con aceites esenciales. Masoterapeuta certificada en la Región Metropolitana, Chile.</image:caption>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://www.masajes-instantedecalma.cl/Descontracturante.jpeg</image:loc>
+            <image:title>Masaje descontracturante profundo para dolor cervical y lumbar en Santiago</image:title>
+            <image:caption>Masoterapia descontracturante para nudos musculares cervicales, dorsales y lumbares. Región Metropolitana, Chile.</image:caption>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://www.masajes-instantedecalma.cl/Maderoterapia.jpeg</image:loc>
+            <image:title>Maderoterapia corporal para reducir celulitis y modelar el cuerpo en Santiago</image:title>
+            <image:caption>Maderoterapia con instrumentos de madera anatómicos para modelar, desinflamar y reducir celulitis. Región Metropolitana, Chile.</image:caption>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://www.masajes-instantedecalma.cl/Linfatico.jpeg</image:loc>
+            <image:title>Drenaje linfático manual para reducir inflamación en Santiago, Región Metropolitana</image:title>
+            <image:caption>Drenaje linfático manual suave para reducir edema, retención de líquidos y favorecer la depuración natural. Chile.</image:caption>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://www.masajes-instantedecalma.cl/Ventosas.jpeg</image:loc>
+            <image:title>Terapia con ventosas móviles sin marcas en Santiago, Región Metropolitana</image:title>
+            <image:caption>Liberación miofascial con ventosas móviles que no dejan marcas ni hematomas. Masoterapia profesional en Chile.</image:caption>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://www.masajes-instantedecalma.cl/Piedras.jpeg</image:loc>
+            <image:title>Masaje con piedras calientes de basalto volcánico en Santiago</image:title>
+            <image:caption>Masaje geotermal con piedras de basalto volcánico para relajación profunda. Región Metropolitana, Chile.</image:caption>
+        </image:image>
+    </url>
+
 </urlset>
