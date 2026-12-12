@@ -1,4 +1,77 @@
+# ============================================================
+# robots.txt — Instante de Calma
+# Archivo público: https://www.masajes-instantedecalma.cl/robots.txt
+# ============================================================
+
+# Regla global: rastreo completo permitido
 User-agent: *
 Allow: /
 
-Sitemap: https://masajes-instantedecalma.cl/sitemap.xml
+# Crawlers específicos
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Previews en redes sociales y mensajería
+User-agent: FacebookExternalHit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+# Bots de búsqueda / asistencia IA (permitidos para visibilidad)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Bloqueo de entrenamiento general (opcional)
+User-agent: GPTBot
+Disallow: /
+
+# Rutas no públicas / prevención
+Disallow: /*.json$
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /.env
+Disallow: /*.sql$
+Disallow: /*.log$
+Disallow: /*.bak$
+
+# Sitemap oficial
+Sitemap: https://www.masajes-instantedecalma.cl/sitemap.xml
